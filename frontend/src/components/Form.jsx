@@ -10,7 +10,6 @@ function Form(){
         e.preventDefault();
         try {
             const response = await axios.post("https://bhasha-ai-ttvf.onrender.com/", { text});
-            console.log(response.data);
             setResult(response.data.translated_text)
         } catch (error) {
             console.error(error);
