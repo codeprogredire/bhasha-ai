@@ -9,7 +9,7 @@ function Form(){
     async function handleSubmit(e){
         e.preventDefault();
         try {
-            const response = await axios.post("http://localhost:8000", { text});
+            const response = await axios.post("https://bhasha-ai-ttvf.onrender.com/", { text});
             console.log(response.data);
             setResult(response.data.translated_text)
         } catch (error) {

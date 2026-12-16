@@ -4,7 +4,7 @@ from pydantic import BaseModel
 from model import chain
 
 app = FastAPI()
-app.add_middleware(CORSMiddleware, allow_origins=["http://localhost:5173","http://127.0.0.1:5173"], allow_methods=["*"], allow_headers=["*"])
+app.add_middleware(CORSMiddleware, allow_origins=["https://bhasha-ai-swart.vercel.app/"], allow_methods=["*"], allow_headers=["*"])
 
 class TextRequest(BaseModel):
     text: str
